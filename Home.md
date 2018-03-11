@@ -1,5 +1,8 @@
 Welcome to the stampyt-app wiki !
 
+This application allow users to manage Garage and Car. <br/>
+Users car create Garage with detailed informations and add Cars into it. <br/>
+
 1. How to use the app
 2. Use cases
     1. Nominal cases
